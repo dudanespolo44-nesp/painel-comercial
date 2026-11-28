@@ -1,38 +1,29 @@
-# Painel Comercial
+# Welcome to your Lovable project
 
-Painel comercial interativo criado a partir da planilha **Gestão Comercial**, com 1.298 propostas registradas entre 2022 e 2026.
+This project was built with [Lovable](https://lovable.dev).
 
-## Indicadores
+## Build with Lovable
 
-- Total de propostas e propostas ganhas
-- Taxa de conversão por ano, segmento, categoria, cliente e orçamentista
-- Prazo médio de entrega das propostas
-- Funil de propostas ganhas, perdidas e em aberto
-- Distribuição por estado e tipo de proposta
-- Volume das obras ganhas: área, concreto e aço
-- Consulta detalhada das propostas de cada indicador, com busca e paginação
+Open your project in the [Lovable editor](https://lovable.dev) and keep building.
 
-## Dados
+- **Ship faster**: describe what you want to build and Lovable handles the code.
+- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
+- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
 
-Os arquivos `src/data/propostas.json` e `src/data/propostas-detalhes.json` contêm o retrato dos dados usados pelo painel, incluindo nomes de clientes, obras e municípios. **Este repositório é público e essas informações estão visíveis para qualquer pessoa.**
+## Development
 
-A taxa de conversão considera propostas ganhas (`Aceito` e `Concluído`) divididas pelas propostas com resultado final (`ganhas + Cancelado + Descartado`). Propostas em aberto não entram nesse cálculo.
+Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
 
-## Executar localmente
-
-Requer [Bun](https://bun.sh/).
-
-```bash
-bun install
-bun run dev
+```sh
+git clone <this-repository-url>
+cd <repository-name>
+npm i
+npm run dev
 ```
 
-## Testes
+## Built with
 
-```bash
-bunx vitest run
-```
-
-## Tecnologias
-
-React 19, TanStack Start, Vite, Tailwind CSS e Recharts.
+- TanStack Start
+- TypeScript
+- React
+- Tailwind CSS
