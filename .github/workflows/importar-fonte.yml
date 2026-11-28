@@ -13,7 +13,9 @@ jobs:
       - uses: actions/checkout@v4
       - name: Extrair código e dados
         run: |
-          cat painel-part-* > painel-comercial-source.tar.xz
+          sed 's/Zkj8a+bBpOBf/Zkj8aP+bBpOBf/' painel-part-01-text | base64 -d > painel-part-01
+          base64 -d painel-part-02-text > painel-part-02
+          cat painel-part-00 painel-part-01 painel-part-02 > painel-comercial-source.tar.xz
           mkdir source
           tar -xJf painel-comercial-source.tar.xz -C source
           cp -a source/. .
